@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Model checkpoints & large raw datasets
+checkpoints*/
+saved_models/
+*.pth
+*.pt
+*.npz
+*.mat
+*.h5
+CWRU_Bearing_NumPy/
+QCNN_for_bearing_diagnosis/
+codebrim/
+QuakeScope/
+
+# Jupyter & OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
